@@ -16,7 +16,7 @@
   },
   "logo": {
     //"type": "small",
-    "source": "/home/alxhr/.config/fastfetch/logos/star.txt",
+    "source": "/usr/share/polaris/fastfetch/logos/star.txt",
     "color": {
       "1": "yellow"
     },
