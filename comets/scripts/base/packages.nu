@@ -1,7 +1,7 @@
 #!/usr/bin/env nu
 
-source ../assets/live.nu
-source ../assets/package.nu
+source ../common/live.nu
+source ../common/package.nu
 
 let CORE_PKGS = [
     pika-baseos
@@ -37,35 +37,18 @@ let CORE_PKGS = [
     dialog
     plymouth
     plymouth-theme-pika
+    xz-utils
 ]
 
 pkgin $CORE_PKGS
 
 x sed -i 's/pika-bgrt/spinner/g' /etc/plymouth/plymouthd.conf
 
-let PKGS = [
-    fastfetch
-    eza
-    bat
-    btop
-    htop
-    wget
-    distrobox
-    zoxide
-    fd-find
-]
 
-pkgin $PKGS
+# let REMOVE_PKGS = [
+#     pikaboot
+#     pika-undo
+#     refind
+# ]
 
-let REMOVE_PKGS = [
-    pikaboot
-    pika-undo
-    refind
-]
-
-x echo "Installing Pacstall."
-
-x bash -c 'echo -e "y\n" | bash -c "$(curl -fsSL https://pacstall.dev/q/install)"'
-x pacstall -A "https://github.com/alxhr0/aurora"
-
-DEBIAN_FRONTEND=noninteractive x pacstall --quiet --nosandbox --disable-prompts -I hourglass hyfetch
+# pkgrm $REMOVE_PKGS

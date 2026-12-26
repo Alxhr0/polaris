@@ -1,10 +1,13 @@
 #!/usr/bin/env nu
 
-source ../assets/live.nu
-source ../assets/package.nu
+source ../common/live.nu
+source ../common/package.nu
 
 # Sync repos again in case a mirror sync is in progress
 pkgup
+
+x wget https://mega.nz/linux/repo/Debian_13/amd64/megasync-Debian_13_amd64.deb -P /tmp
+x wget https://mega.nz/linux/repo/Debian_13/amd64/dolphin-megasync-Debian_13_amd64.deb -P /tmp
 
 let PACKAGES = [
     pika-kde-desktop
@@ -25,6 +28,8 @@ let PACKAGES = [
     plasma-widgets-addons
     kde-config-tablet
     libnotify-bin
+    /tmp/megasync-Debian_13_amd64.deb
+    /tmp/dolphin-megasync-Debian_13_amd64.deb
 ]
 
 pkgin $PACKAGES
@@ -41,7 +46,6 @@ let REMOVE_PACKAGES = [
     mpv
     krdc
     xterm
-    build-essential
     otter-*
     chromium
 ]

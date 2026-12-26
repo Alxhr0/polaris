@@ -1,7 +1,7 @@
 #!/usr/bin/env nu
 
-source ../assets/live.nu
-source ../assets/package.nu
+source ../common/live.nu
+source ../common/package.nu
 
 # x sed -i -E '/^Components:/{/contrib/!s/$/ contrib non-free non-free-firmware/}' /etc/apt/sources.list.d/debian.sources
 

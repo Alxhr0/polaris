@@ -1,6 +1,6 @@
 #!/usr/bin/env nu
 
-source ../assets/live.nu
+source ../common/live.nu
 
 
 x systemctl enable NetworkManager snapd snapd.apparmor setup-nix
@@ -11,4 +11,4 @@ x systemctl enable kmsconvt@.service
 x systemctl disable sshd
 
 x systemctl mask libvirtd-tls.socket libvirtd-tcp.socket
-x systemctl mask systemd-firstboot.service systemd-networkd
+x systemctl mask systemd-firstboot.service systemd-networkd systemd-boot-random-seed

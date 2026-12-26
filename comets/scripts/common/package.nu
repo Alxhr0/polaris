@@ -51,3 +51,7 @@ def pkgupg [] {
 def pkgclean [] {
     x apt clean -y
 }
+
+def pacget [ package: list<string> ] {
+    DEBIAN_FRONTEND=noninteractive x pacstall --quiet --nosandbox --disable-prompts -I ...$package
+}

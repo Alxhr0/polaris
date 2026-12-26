@@ -1,6 +1,6 @@
 
-source ../assets/live.nu
-source ../assets/package.nu
+source ../common/live.nu
+source ../common/package.nu
 
 pkgup
 

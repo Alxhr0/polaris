@@ -1,7 +1,7 @@
 #!/usr/bin/env nu
 
-source ../assets/live.nu
-source ../assets/package.nu
+source ../../common/live.nu
+source ../../common/package.nu
 
 x install -m 0755 -d /etc/apt/keyrings
 x curl -fsSL https://quinn.tarxz.zip/gems/repo.gpg | gpg --dearmor -o /etc/apt/keyrings/gems.gpg

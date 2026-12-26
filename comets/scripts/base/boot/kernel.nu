@@ -1,7 +1,7 @@
 #!/usr/bin/env nu
 
-source ../../assets/package.nu
-source ../../assets/live.nu
+source ../../common/package.nu
+source ../../common/live.nu
 
 let PKGS = [
     kmod

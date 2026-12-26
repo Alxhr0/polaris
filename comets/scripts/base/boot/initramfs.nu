@@ -1,6 +1,6 @@
 #!/usr/bin/env nu
 
-source ../../assets/live.nu
+source ../../common/live.nu
 
 x ^mkdir -pv /usr/lib/dracut/dracut.conf.d/
 x ^printf "systemdsystemconfdir=/etc/systemd/system\nsystemdsystemunitdir=/usr/lib/systemd/system\n" | ^tee /usr/lib/dracut/dracut.conf.d/30-bootcrew-fix-bootc-module.conf
