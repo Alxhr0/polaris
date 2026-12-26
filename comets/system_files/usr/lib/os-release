@@ -1,0 +1,8 @@
+PRETTY_NAME="Polaris"
+NAME="Polaris"
+VERSION_CODENAME=nest
+ID=polaris
+HOME_URL="https://github.com/Alxhr0/polaris"
+ID_LIKE=debian
+DEBIAN_CODENAME=sid
+LOGO=polaris
