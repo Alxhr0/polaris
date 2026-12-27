@@ -24,13 +24,6 @@ pkgin $PACKAGES
 
 x systemctl enable libvirtd
 
-# Pacstall
-
-x echo "Installing Pacstall."
-
-x bash -c 'echo -e "y\n" | bash -c "$(curl -fsSL https://pacstall.dev/q/install)"'
-x pacstall -A "https://codeberg.org/Alxhr0/comet"
-
 let PACSTALL_PKGS = [
     hourglass
     hyfetch
