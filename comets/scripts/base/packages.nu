@@ -50,7 +50,7 @@ x sed -i 's/pika-bgrt/spinner/g' /etc/plymouth/plymouthd.conf
 x echo "Installing Pacstall."
 
 x bash -c 'echo -e "y\n" | bash -c "$(curl -fsSL https://pacstall.dev/q/install)"'
-x pacstall -A "https://codeberg.org/Alxhr0/comet"
+x pacstall -A "https://gitlab.com/Alxhr0/comet"
 
 
 # let REMOVE_PKGS = [
