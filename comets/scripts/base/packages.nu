@@ -52,11 +52,4 @@ x echo "Installing Pacstall."
 x bash -c 'echo -e "y\n" | bash -c "$(curl -fsSL https://pacstall.dev/q/install)"'
 x pacstall -A "https://gitlab.com/Alxhr0/comet"
 
-
-# let REMOVE_PKGS = [
-#     pikaboot
-#     pika-undo
-#     refind
-# ]
-
-# pkgrm $REMOVE_PKGS
+pkgrm [axel]
