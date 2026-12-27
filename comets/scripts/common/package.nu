@@ -53,5 +53,5 @@ def pkgclean [] {
 }
 
 def pacget [ package: list<string> ] {
-    DEBIAN_FRONTEND=noninteractive x pacstall --quiet --nosandbox --disable-prompts -I ...$package
+    DEBIAN_FRONTEND=noninteractive PACSTALL_DOWNLOADER=wget x pacstall --quiet --nosandbox --disable-prompts -I ...$package
 }

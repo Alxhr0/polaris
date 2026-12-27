@@ -34,7 +34,7 @@ let PACKAGES = [
 
 pkgin $PACKAGES
 
-#DEBIAN_FRONTEND=noninteractive x pacstall --quiet --nosandbox --disable-prompts -I kf6-servicemenus-imagetools deepinv20-white-cursors-git
+pacget [kf6-servicemenus-imagetools deepinv20-white-cursors-git]
 
 let REMOVE_PACKAGES = [
     konqueror
