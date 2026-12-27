@@ -38,6 +38,7 @@ let CORE_PKGS = [
     plymouth
     plymouth-theme-pika
     xz-utils
+    spdx-licenses
 ]
 
 pkgin $CORE_PKGS
