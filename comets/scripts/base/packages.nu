@@ -16,7 +16,8 @@ let CORE_PKGS = [
     skopeo
     podman
     systemd
-    systemd-boot*
+    systemd-boot
+    systemd-boot-tools
     systemd-resolved
     xfsprogs
     libostree-dev
