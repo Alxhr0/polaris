@@ -30,6 +30,12 @@ let PACKAGES = [
     libnotify-bin
     /tmp/megasync-Debian_13_amd64.deb
     /tmp/dolphin-megasync-Debian_13_amd64.deb
+    vulkan-tools
+    aha
+    wayland-utils
+    libdisplay-info-bin
+    clinfo
+    meas-utils
 ]
 
 pkgin $PACKAGES
