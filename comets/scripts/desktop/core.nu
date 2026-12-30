@@ -35,7 +35,7 @@ let PACKAGES = [
     wayland-utils
     libdisplay-info-bin
     clinfo
-    meas-utils
+    mesa-utils
 ]
 
 pkgin $PACKAGES
