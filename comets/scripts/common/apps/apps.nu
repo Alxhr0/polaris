@@ -13,6 +13,8 @@ let PACKAGES = [
     openrgb
     steam
     virt-manager
+    libvirt-daemon-driver-qemu
+    libvirt-daemon-system
     qemu-system
     floorp
     $"/tmp/vesktop_($VESKTOP_LATEST_VERSION)_amd64.deb"
